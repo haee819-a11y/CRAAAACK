@@ -1,4 +1,4 @@
---- LEAKED BY SPHYNX LOLLL SKIDDED NIGGER
+
  getgenv().__MoonShouldRun then
   getgenv().__MoonShouldRun = false
   task.wait(0.05)
